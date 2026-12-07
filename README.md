@@ -36,6 +36,16 @@ MWCO_Upper(Input): Upper Molecular Weight Cut-Off, refers to the upper limit of 
 
 degree of methacrylation (Output): It expresses, as a percentage (%), the proportion of functional groups on silk fibroin that have been modified via methacrylation.
 
+# Proposed Algorithm
+
+This repository includes the Python implementation of the proposed machine learning algorithm.
+
+# Requirements
+
+Numpy
+Pandas
+Scikit-learn
+
 # Note
 
 In the SilkMA synthesis dataset, compiled from the literature, missing observations arose because the source articles did not consistently report all synthesis parameters. Based on the assumption that these omissions largely occurred because certain parameters were not explicitly stated as they are considered standard protocol the missing values ​​were imputed using the most frequently occurring value (mode) for each respective variable. Gaps that are not addressed in the articles but are necessary for machine learning algorithms to function have been filled in the dataset and marked in red.
